@@ -1,106 +1,52 @@
-# Awesome-LLM-AI-Observability
+![Awesome LLM & AI Observability](assets/banner.svg)
 
-## Top LLM & AI Observability Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-LLM-AI-Observability/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-LLM-AI-Observability?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🔭 Awesome LLM & AI Observability
 
+## 🚀 Top LLM & AI Observability Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
-
 *Focused on LLM Tracing, Token & Cost Analytics, OpenTelemetry GenAI Instrumentation, Prompt Versioning & Hallucination Monitoring*  
-
 **Last updated: December 2026**
-
-
 
 This repository tracks notable **SaaS platforms** and **open-source projects** for **LLM & AI Observability**. These systems capture, trace, and analyze production large language model calls, RAG retrieval pipelines, and multi-step autonomous agent trajectories—tracking prompt/completion pairs, Time-To-First-Token (TTFT), token usage and dollar spend, hallucination/drift scores, prompt regressions, and OpenTelemetry GenAI semantic conventions.
 
-
-
-**Examples** include Datadog AI Integrations Monitoring (LLM Observability), Langfuse, Arize Phoenix, Helicone, Braintrust, LangSmith, WhyLabs, Galileo, AgentOps, and Keywords AI (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted LLM observability suites (`Langfuse`, `Arize Phoenix`, `Comet Opik`, `Helicone`, `Lunary`, `Agenta`, `TruLens`), OpenTelemetry AI instrumentation (`OpenLLMetry`, `OpenInference`), high-scale OTLP backends (`OpenObserve`, `SigNoz`, `TensorZero`), and zero-PII data/drift profiling (`WhyLogs`, `Evidently AI`) — ideal for AI platform engineers, MLOps teams, and SREs building transparent, vendor-independent LLMOps stacks.
-
-
-
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## Table of Contents
+## 📊 Sector Overview & Market Dynamics
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+The LLM and AI observability sector is estimated at **$2.7B–$3.4B in 2026** (growing at ~30–36% CAGR) as enterprises transition generative AI and multi-agent systems into production. The market exhibits a **hybrid structure**: it remains **highly fragmented at the innovation edge** with specialized open-source and developer-first tools, while **rapidly concentrating at the enterprise layer** through APM incumbents (Datadog, Dynatrace, Cisco/Splunk) and major M&A (e.g., ClickHouse acquiring Langfuse, Dynatrace acquiring Arize AI, and Cisco acquiring Galileo).
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## ☁️ SaaS/Hosted Platforms
 
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Datadog AI Integrations Monitoring (LLM Observability)](https://datadoghq.com)**  
-
-  Full-stack AI observability platform offering end-to-end LLM chain tracing, token/cost tracking, hallucination/toxicity detection, and GPU infrastructure correlation.
-
-
-
-- **[Langfuse Cloud](https://langfuse.com)**  
-
-  Managed cloud hosting for the open-source Langfuse platform delivering nested LLM trace trees, prompt version management, evaluation pipelines, and SOC 2 / GDPR compliance.
-
-
-
-- **[Arize Phoenix Cloud (Arize AX)](https://arize.com)**  
-
-  Enterprise AI observability and evaluation platform built on OpenTelemetry providing trace root-cause analysis, embedding drift visualization, and LLM-as-a-Judge experiments.
-
-
-
-- **[Helicone](https://helicone.ai)**  
-
-  Open-core AI gateway and LLM observability platform offering one-line proxy logging, semantic caching, rate limiting, prompt versioning, and per-user cost tracking.
-
-
-
-- **[Braintrust](https://braintrust.dev)**  
-
-  End-to-end AI evaluation, logging, and prompt playground platform unifying production trace monitoring with CI/CD regression scoring and dataset curation.
-
-
-
-- **[LangSmith (LangChain)](https://langchain.com)**  
-
-  Unified LLM debugging, tracing, and evaluation platform supporting real-time agent trajectory inspection, online evaluators, human annotation queues, and monitoring alerts.
-
-
-
-- **[WhyLabs](https://whylabs.ai)**  
-
-  AI observability and security platform powered by `whylogs` monitoring LLM drift, prompt injections, PII leakage, and data quality across production pipelines.
-
-
-
-- **[Galileo](https://rungalileo.io)**  
-
-  GenAI observability and evaluation platform utilizing Luna evaluation models for real-time hallucination scoring, RAG context attribution, and guardrail alerting.
-
-
-
-- **[AgentOps](https://agentops.ai)**  
-
-  Dedicated AI agent observability and replay platform capturing multi-agent tool calls, recursive loops, session costs, and failure diagnostics.
-
-
-
-- **[Keywords AI](https://keywordsai.co)**  
-
-  Unified LLM gateway and observability suite providing real-time request logs, latency/cost analytics, prompt management, and multi-model routing.
+| Platform | Description | Company Size (Valuation / Revenue) | Starting Paid Tier | Free Tier Limit |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Datadog AI Integrations Monitoring (LLM Observability)](https://datadoghq.com)** | Full-stack AI observability platform offering end-to-end LLM chain tracing, token/cost tracking, hallucination/toxicity detection, and GPU infrastructure correlation. | ~$73B–$79B market cap (~$4.2B+ TTM revenue) | $160/month (Pro, annual; ~$200/mo monthly) for 100,000 LLM spans/mo | 40,000 LLM spans/month, 15-day retention (plus 14-day platform free trial) |
+| **[LangSmith (LangChain)](https://langchain.com)** | Unified LLM debugging, tracing, and evaluation platform supporting real-time agent trajectory inspection, online evaluators, human annotation queues, and monitoring alerts. | $3B valuation (Series C; ~$14M–$16M ARR est.) | $39/user/month (Plus) | 5,000 base traces/month, 1 user seat, 14-day retention |
+| **[Arize Phoenix Cloud (Arize AX)](https://arize.com)** | Enterprise AI observability and evaluation platform built on OpenTelemetry providing trace root-cause analysis, embedding drift visualization, and LLM-as-a-Judge experiments. | $915M acquisition by Dynatrace (~$25M–$45M ARR est.) | $50/month (Pro) | 25,000 trace spans/month, 1 GB ingestion/month, 15-day retention, 10 Signal issues/month |
+| **[Braintrust](https://braintrust.dev)** | End-to-end AI evaluation, logging, and prompt playground platform unifying production trace monitoring with CI/CD regression scoring and dataset curation. | $800M valuation (Series B) | $249/month (Pro) for 5 GB processed data & 50,000 scores/mo | 1 GB processed data/month (~1M spans), 10,000 scores/month, 14-day retention |
+| **[Galileo](https://rungalileo.io)** | GenAI observability and evaluation platform utilizing Luna evaluation models for real-time hallucination scoring, RAG context attribution, and guardrail alerting. | $100M–$250M est. valuation ($68M raised; acquired by Cisco) | $100/month (Pro, annual; ~$150/mo monthly) | 5,000 traces/month, unlimited users |
+| **[WhyLabs](https://whylabs.ai)** | AI observability and security platform powered by `whylogs` monitoring LLM drift, prompt injections, PII leakage, and data quality across production pipelines. | ~$40M est. valuation ($14M raised; ~$2M–$10M ARR est.; acquired by Apple) | $125/month (Expert/Pro) | 1 model/project, daily/weekly monitoring (free forever) |
+| **[Langfuse Cloud](https://langfuse.com)** | Managed cloud hosting for the open-source Langfuse platform delivering nested LLM trace trees, prompt version management, evaluation pipelines, and SOC 2 / GDPR compliance. | Acquired by ClickHouse ($4.5M raised prior) | $29/month (Core) for 100,000 units/mo | 50,000 billable units/month, 30-day retention, 2 users |
+| **[Helicone](https://helicone.ai)** | Open-core AI gateway and LLM observability platform offering one-line proxy logging, semantic caching, rate limiting, prompt versioning, and per-user cost tracking. | ~$1M ARR est. ($1.5M–$2M+ raised, YC-backed) | $79/month (Pro) | 10,000 requests/month, 1 GB storage, 1 seat, 7-day retention |
+| **[AgentOps](https://agentops.ai)** | Dedicated AI agent observability and replay platform capturing multi-agent tool calls, recursive loops, session costs, and failure diagnostics. | $2.6M pre-seed raised | $40/month (Pro) | 5,000 tracked events/month |
+| **[Keywords AI](https://keywordsai.co)** | Unified LLM gateway and observability suite providing real-time request logs, latency/cost analytics, prompt management, and multi-model routing. | ~$500K seed raised (YC-backed) | $199/month (Team, annual; $249/mo monthly) | 100,000 logs/month, 1,000 scores, unlimited seats |
 
 
 
