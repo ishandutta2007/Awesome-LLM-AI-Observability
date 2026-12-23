@@ -144,6 +144,12 @@ The LLM and AI observability sector is estimated at **$2.7B–$3.4B in 2026** (g
 
 
 
+- **[ai-panel (`ai-dashboad/ai-panel`)](https://github.com/ai-dashboad/ai-panel)**  
+
+  MIT-licensed self-hosted AI API gateway in Go (Kratos) and React, with OpenAI and Anthropic compatibility and cross-protocol conversion, multi-upstream key pools with automatic failover, RPM/TPM rate limits, and prepaid usage billing.
+
+
+
 - **[LiteLLM Proxy (`BerriAI/litellm`)](https://github.com)**  
 
   MIT-licensed unified LLM gateway tracking per-key/per-team token spend, latency, and error rates while exporting OpenTelemetry traces to Langfuse, Phoenix, and Datadog.
