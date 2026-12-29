@@ -47,6 +47,7 @@ The LLM and AI observability sector is estimated at **$2.7B–$3.4B in 2026** (g
 | **[Helicone](https://helicone.ai)** | Open-core AI gateway and LLM observability platform offering one-line proxy logging, semantic caching, rate limiting, prompt versioning, and per-user cost tracking. | ~$1M ARR est. ($1.5M–$2M+ raised, YC-backed) | $79/month (Pro) | 10,000 requests/month, 1 GB storage, 1 seat, 7-day retention |
 | **[AgentOps](https://agentops.ai)** | Dedicated AI agent observability and replay platform capturing multi-agent tool calls, recursive loops, session costs, and failure diagnostics. | $2.6M pre-seed raised | $40/month (Pro) | 5,000 tracked events/month |
 | **[Keywords AI](https://keywordsai.co)** | Unified LLM gateway and observability suite providing real-time request logs, latency/cost analytics, prompt management, and multi-model routing. | ~$500K seed raised (YC-backed) | $199/month (Team, annual; $249/mo monthly) | 100,000 logs/month, 1,000 scores, unlimited seats |
+| **[NeoMundi](https://neomundi.io/)** | Compare n8n mission runs and inspect signed receipts for individual model observations. | Undisclosed | See provider | 500 trial observations |
 
 
 
